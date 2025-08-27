@@ -1,0 +1,86 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Custom styles for Hero Section */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), url('https://images.unsplash.com/photo-1549206385-e10f13e71784?w=1600&q=80') center center/cover no-repeat;
+    background-attachment: fixed;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+/* General Section Styles */
+section {
+    padding: 80px 0;
+}
+
+/* Service Card Styles */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+.service-card .service-img {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-img {
+    transform: scale(1.05);
+}
+
+/* Projects Carousel Styles */
+.carousel-img {
+    height: 60vh;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.carousel-caption h3 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+/* About Section Image */
+.about-section img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Team Section Styles */
+.team-img {
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+}
+.team-card {
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: scale(1.05);
+}
+
+/* Custom Utilities */
+.text-primary {
+    color: #3498db !important;
+}
+.text-warning {
+    color: #f39c12 !important;
+}
